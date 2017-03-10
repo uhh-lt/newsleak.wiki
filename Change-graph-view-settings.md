@@ -15,3 +15,5 @@ The user has several possibilities to adjust the appearance of the graph view
     1. Reset focus of the view.
    
     1. Zoom in or out in the view.
+
+![](https://github.com/tudarmstadt-lt/newsleak-frontend/blob/master/public/images/graphsettings.png)
