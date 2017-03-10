@@ -13,7 +13,7 @@ The software development was funded by [Volkswagenstiftung](https://www.volkswag
 Users can browse through the document collection using an interactive visual interface. It enables faceted document exploration within several views:
 ![](https://github.com/tudarmstadt-lt/newsleak-frontend/blob/master/public/images/mainwindow.png)
 
-1. Graph view: shows named entities and their relations.
+1. [Graph view](Graph-view): shows named entities and their relations.
 
 2. Frequency overview: Shows the number of documents for entities or metadata according to the current filter.
 3. Document timeline view: shows the document frequency over time for the active filters
