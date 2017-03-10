@@ -6,7 +6,7 @@ It shows the extracted entities and their relationships for the entities with hi
 
 The view provides many interactions:
 
-* Change graph view settings
+* [Change graph view settings](Change-graph-view-settings)
 
 * Interact directly with entities
 
